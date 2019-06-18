@@ -510,3 +510,5 @@ vJjJ8qlSdWKo,new_conn_from_client,127.0.0.1|80|8000__
 NFEQCDoS7lrn,new_conn_from_client,127.0.0.1|80|8000__
 4Etm1pTI1o2b,new_conn_from_client,127.0.0.1|80|8000__
 1jWaojraMTtf,new_conn_from_client,127.0.0.1|80|8000__
+CeDq0pS0K4ZF,new_conn_from_client,127.0.0.1|80|8000__
+BfuwLuHlvY5e,new_conn_from_client,127.0.0.1|80|8000__
