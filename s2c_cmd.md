@@ -5,3 +5,4 @@ mkFsAwFWwBXH,server_conn_ok__
 HCGBTOf3HONc,server_conn_ok__
 M9FWiFe2VzyP,server_conn_ok__
 4YdMEFaVyTYf,server_conn_ok__
+98GamhHSDOAV,server_conn_failed__
